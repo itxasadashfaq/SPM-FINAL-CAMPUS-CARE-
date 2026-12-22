@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusCare – Campus Complaint & Maintenance Management System
 
 SPM (CSE-494) final-term project. Students submit complaints about campus facilities
