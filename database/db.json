@@ -1,0 +1,440 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Maintenance Admin",
+      "regNo": "",
+      "email": "adminpanel@gmail.com",
+      "password": "3b612c75a7b5048a435fb6ec81e52ff92d6d795a8b5a9c17070f6a63c97a53b2",
+      "role": "admin",
+      "createdAt": "2026-12-22T09:48:21.419Z"
+    },
+    {
+      "id": 2,
+      "name": "Ali Raza",
+      "regNo": "FA23-BSE-012",
+      "email": "ali.raza@student.edu.pk",
+      "password": "bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f",
+      "role": "student",
+      "createdAt": "2026-12-22T09:48:28.170Z"
+    },
+    {
+      "id": 3,
+      "name": "Ayesha Khan",
+      "regNo": "FA23-BSE-027",
+      "email": "ayesha.khan@student.edu.pk",
+      "password": "bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f",
+      "role": "student",
+      "createdAt": "2026-12-22T09:48:28.218Z"
+    },
+    {
+      "id": 4,
+      "name": "Hamza Tariq",
+      "regNo": "FA23-BSE-041",
+      "email": "hamza.tariq@student.edu.pk",
+      "password": "bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f",
+      "role": "student",
+      "createdAt": "2026-12-22T09:48:28.232Z"
+    },
+    {
+      "id": 5,
+      "name": "Fatima Noor",
+      "regNo": "FA23-BSE-055",
+      "email": "fatima.noor@student.edu.pk",
+      "password": "bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f",
+      "role": "student",
+      "createdAt": "2026-12-22T09:48:28.244Z"
+    },
+    {
+      "id": 6,
+      "name": "Abdul Mueed",
+      "regNo": "FA23-BSE-002",
+      "email": "mueedd6@gmail.com",
+      "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "createdAt": "2026-12-22T10:10:26.356Z"
+    },
+    {
+      "id": 7,
+      "name": "Asad Ashfaq",
+      "regNo": "FA23-BSE-031",
+      "email": "asadashfaqru@gmail.com",
+      "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "createdAt": "2026-12-22T12:39:06.667Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": 1001,
+      "studentId": 2,
+      "title": "Projector not working",
+      "category": "Classroom",
+      "location": "Room C-12, Block C",
+      "description": "The projector does not turn on since Monday. Lectures are being delivered without slides.",
+      "priority": "High",
+      "status": "In Progress",
+      "remark": "Technician assigned. Projector lamp will be replaced by tomorrow.",
+      "createdAt": "2026-12-22T09:48:28.396Z",
+      "updatedAt": "2026-12-22T09:48:28.410Z"
+    },
+    {
+      "id": 1002,
+      "studentId": 3,
+      "title": "No power in Computer Lab 3",
+      "category": "Electricity",
+      "location": "Lab 3, Block B",
+      "description": "Half of the sockets in the lab have no power. Students cannot use the PCs in the last two rows.",
+      "priority": "High",
+      "status": "Resolved",
+      "remark": "Faulty circuit breaker replaced. Power restored in all sockets.",
+      "createdAt": "2026-12-22T09:48:28.425Z",
+      "updatedAt": "2026-12-22T09:48:28.451Z"
+    },
+    {
+      "id": 1003,
+      "studentId": 4,
+      "title": "Wi-Fi not working in library",
+      "category": "Internet",
+      "location": "Main Library, 1st floor",
+      "description": "Wi-Fi connects but there is no internet access on the first floor of the library.",
+      "priority": "Medium",
+      "status": "Resolved",
+      "remark": "Access point restarted and firmware updated.",
+      "createdAt": "2026-12-22T09:48:28.458Z",
+      "updatedAt": "2026-12-22T09:48:28.484Z"
+    },
+    {
+      "id": 1004,
+      "studentId": 5,
+      "title": "Broken chairs in classroom",
+      "category": "Furniture",
+      "location": "Room A-05, Block A",
+      "description": "Around 6 chairs have broken arm rests and two have loose legs.",
+      "priority": "Medium",
+      "status": "Pending",
+      "remark": "",
+      "createdAt": "2026-12-22T09:48:28.504Z",
+      "updatedAt": "2026-12-22T09:48:28.504Z"
+    },
+    {
+      "id": 1005,
+      "studentId": 2,
+      "title": "Water cooler not working",
+      "category": "Other",
+      "location": "Ground floor, Block B",
+      "description": "The water cooler near the stairs is not cooling at all.",
+      "priority": "Low",
+      "status": "Rejected",
+      "remark": "Duplicate complaint. This cooler is already under repair by the vendor.",
+      "createdAt": "2026-12-22T09:48:28.521Z",
+      "updatedAt": "2026-12-22T09:48:28.551Z"
+    },
+    {
+      "id": 1006,
+      "studentId": 3,
+      "title": "Ceiling fan making loud noise",
+      "category": "Electricity",
+      "location": "Room C-08, Block C",
+      "description": "The middle ceiling fan makes a loud noise and shakes at full speed.",
+      "priority": "Low",
+      "status": "Pending",
+      "remark": "",
+      "createdAt": "2026-12-22T09:48:28.567Z",
+      "updatedAt": "2026-12-22T09:48:28.567Z"
+    },
+    {
+      "id": 1007,
+      "studentId": 4,
+      "title": "PCs not booting in Software Lab 1",
+      "category": "Laboratory",
+      "location": "Software Lab 1, Block D",
+      "description": "Five PCs in row 3 do not boot. They show a black screen after the BIOS logo.",
+      "priority": "High",
+      "status": "In Progress",
+      "remark": "Lab engineer is checking RAM and power supplies.",
+      "createdAt": "2026-12-22T09:48:28.585Z",
+      "updatedAt": "2026-12-22T09:48:28.593Z"
+    },
+    {
+      "id": 1008,
+      "studentId": 5,
+      "title": "Damaged whiteboard",
+      "category": "Classroom",
+      "location": "Room B-03, Block B",
+      "description": "The whiteboard surface is scratched and markers cannot be erased properly.",
+      "priority": "Low",
+      "status": "Resolved",
+      "remark": "Whiteboard replaced with a new one.",
+      "createdAt": "2026-12-22T09:48:28.602Z",
+      "updatedAt": "2026-12-22T09:48:28.628Z"
+    },
+    {
+      "id": 1009,
+      "studentId": 2,
+      "title": "Slow internet in common room",
+      "category": "Internet",
+      "location": "Student common room",
+      "description": "Internet speed is very slow in the evening, pages take more than a minute to load.",
+      "priority": "Medium",
+      "status": "Pending",
+      "remark": "",
+      "createdAt": "2026-12-22T09:48:28.637Z",
+      "updatedAt": "2026-12-22T09:48:28.637Z"
+    },
+    {
+      "id": 1010,
+      "studentId": 3,
+      "title": "Oscilloscope not displaying signal",
+      "category": "Laboratory",
+      "location": "Electronics Lab, Block D",
+      "description": "Oscilloscope on bench 4 shows no waveform even with a known signal.",
+      "priority": "Medium",
+      "status": "Pending",
+      "remark": "",
+      "createdAt": "2026-12-22T09:48:28.660Z",
+      "updatedAt": "2026-12-22T09:48:28.660Z"
+    },
+    {
+      "id": 1011,
+      "studentId": 6,
+      "title": "projector not working",
+      "category": "Classroom",
+      "location": "C block C1.1",
+      "description": "it automatically offs",
+      "priority": "High",
+      "status": "In Progress",
+      "remark": "",
+      "createdAt": "2026-12-22T10:10:58.176Z",
+      "updatedAt": "2026-12-22T10:49:01.769Z"
+    },
+    {
+      "id": 1012,
+      "studentId": 6,
+      "title": "lights are blinking",
+      "category": "Electricity",
+      "location": "C block C2.1",
+      "description": "when we on the ights it would be blinked after 10 minutes",
+      "priority": "Medium",
+      "status": "Resolved",
+      "remark": "",
+      "createdAt": "2026-12-22T10:11:26.139Z",
+      "updatedAt": "2026-12-22T10:48:57.193Z"
+    },
+    {
+      "id": 1013,
+      "studentId": 7,
+      "title": "hello helo",
+      "category": "Internet",
+      "location": "bloack a",
+      "description": "hajdhagdjhasgfjaghjfjgdsa",
+      "priority": "High",
+      "status": "Pending",
+      "remark": "",
+      "createdAt": "2026-12-22T12:39:32.598Z",
+      "updatedAt": "2026-12-22T12:39:32.599Z"
+    }
+  ],
+  "status_updates": [
+    {
+      "id": 1,
+      "complaintId": 1001,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Ali Raza",
+      "at": "2026-12-22T09:48:28.396Z"
+    },
+    {
+      "id": 2,
+      "complaintId": 1001,
+      "status": "In Progress",
+      "remark": "Technician assigned. Projector lamp will be replaced by tomorrow.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.410Z"
+    },
+    {
+      "id": 3,
+      "complaintId": 1002,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Ayesha Khan",
+      "at": "2026-12-22T09:48:28.425Z"
+    },
+    {
+      "id": 4,
+      "complaintId": 1002,
+      "status": "In Progress",
+      "remark": "Complaint forwarded to the maintenance team.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.440Z"
+    },
+    {
+      "id": 5,
+      "complaintId": 1002,
+      "status": "Resolved",
+      "remark": "Faulty circuit breaker replaced. Power restored in all sockets.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.451Z"
+    },
+    {
+      "id": 6,
+      "complaintId": 1003,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Hamza Tariq",
+      "at": "2026-12-22T09:48:28.458Z"
+    },
+    {
+      "id": 7,
+      "complaintId": 1003,
+      "status": "In Progress",
+      "remark": "Complaint forwarded to the maintenance team.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.471Z"
+    },
+    {
+      "id": 8,
+      "complaintId": 1003,
+      "status": "Resolved",
+      "remark": "Access point restarted and firmware updated.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.484Z"
+    },
+    {
+      "id": 9,
+      "complaintId": 1004,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Fatima Noor",
+      "at": "2026-12-22T09:48:28.504Z"
+    },
+    {
+      "id": 10,
+      "complaintId": 1005,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Ali Raza",
+      "at": "2026-12-22T09:48:28.521Z"
+    },
+    {
+      "id": 11,
+      "complaintId": 1005,
+      "status": "In Progress",
+      "remark": "Complaint forwarded to the maintenance team.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.535Z"
+    },
+    {
+      "id": 12,
+      "complaintId": 1005,
+      "status": "Rejected",
+      "remark": "Duplicate complaint. This cooler is already under repair by the vendor.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.551Z"
+    },
+    {
+      "id": 13,
+      "complaintId": 1006,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Ayesha Khan",
+      "at": "2026-12-22T09:48:28.567Z"
+    },
+    {
+      "id": 14,
+      "complaintId": 1007,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Hamza Tariq",
+      "at": "2026-12-22T09:48:28.585Z"
+    },
+    {
+      "id": 15,
+      "complaintId": 1007,
+      "status": "In Progress",
+      "remark": "Lab engineer is checking RAM and power supplies.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.593Z"
+    },
+    {
+      "id": 16,
+      "complaintId": 1008,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Fatima Noor",
+      "at": "2026-12-22T09:48:28.602Z"
+    },
+    {
+      "id": 17,
+      "complaintId": 1008,
+      "status": "In Progress",
+      "remark": "Complaint forwarded to the maintenance team.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.612Z"
+    },
+    {
+      "id": 18,
+      "complaintId": 1008,
+      "status": "Resolved",
+      "remark": "Whiteboard replaced with a new one.",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T09:48:28.628Z"
+    },
+    {
+      "id": 19,
+      "complaintId": 1009,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Ali Raza",
+      "at": "2026-12-22T09:48:28.637Z"
+    },
+    {
+      "id": 20,
+      "complaintId": 1010,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Ayesha Khan",
+      "at": "2026-12-22T09:48:28.660Z"
+    },
+    {
+      "id": 21,
+      "complaintId": 1011,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Abdul Mueed",
+      "at": "2026-12-22T10:10:58.176Z"
+    },
+    {
+      "id": 22,
+      "complaintId": 1012,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Abdul Mueed",
+      "at": "2026-12-22T10:11:26.139Z"
+    },
+    {
+      "id": 23,
+      "complaintId": 1012,
+      "status": "Resolved",
+      "remark": "",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T10:48:57.193Z"
+    },
+    {
+      "id": 24,
+      "complaintId": 1011,
+      "status": "In Progress",
+      "remark": "",
+      "by": "Maintenance Admin",
+      "at": "2026-12-22T10:49:01.769Z"
+    },
+    {
+      "id": 25,
+      "complaintId": 1013,
+      "status": "Pending",
+      "remark": "Complaint submitted",
+      "by": "Asad Ashfaq",
+      "at": "2026-12-22T12:39:32.599Z"
+    }
+  ]
+}

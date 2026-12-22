@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusCare – Sign in</title>
+  <link rel="icon" type="image/png" href="img/comsats-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="auth">
+
+  <!-- Left: intro / branding -->
+  <section class="hero">
+    <div class="hero-top">
+      <div class="brand"><span class="logo"><i data-icon="wrench" data-size="20"></i></span>CampusCare</div>
+      <div class="inst"><img class="seal" src="img/comsats-logo.png" alt="COMSATS University Islamabad logo"><span>COMSATS University Islamabad<small>Sahiwal Campus</small></span></div>
+    </div>
+
+    <div>
+      <h1>Report it once. Follow it until it is fixed.</h1>
+      <p>A dead projector, a broken chair, no power or no Wi-Fi in a lab: tell the maintenance office what and where, then watch the status change as they work on it.</p>
+    </div>
+
+    <div class="tag-wrap" aria-hidden="true">
+      <article class="tag">
+        <div class="tag-no"><span>Maintenance complaint</span><b>#1002</b></div>
+        <h3>No power in Computer Lab 3</h3>
+        <dl>
+          <dt>Location</dt><dd>Lab 3, Block B</dd>
+          <dt>Category</dt><dd>Electricity</dd>
+          <dt>Priority</dt><dd>High</dd>
+        </dl>
+        <ol class="tag-steps">
+          <li class="done">Submitted</li>
+          <li class="done">In progress</li>
+          <li>Resolved</li>
+        </ol>
+      </article>
+    </div>
+
+    <ul class="hero-foot">
+      <li><i data-icon="presentation" data-size="15"></i>Classrooms</li>
+      <li><i data-icon="flask" data-size="15"></i>Laboratories</li>
+      <li><i data-icon="armchair" data-size="15"></i>Furniture</li>
+      <li><i data-icon="zap" data-size="15"></i>Electricity</li>
+      <li><i data-icon="wifi" data-size="15"></i>Internet</li>
+    </ul>
+  </section>
+
+  <!-- Right: sign in / register -->
+  <section class="auth-panel">
+    <div class="auth-card">
+      <div class="brand"><img class="seal" src="img/comsats-logo.png" alt="COMSATS University Islamabad logo">CampusCare</div>
+      <h2 id="formTitle">Welcome back</h2>
+      <p id="formSub">Sign in to submit and track your complaints.</p>
+
+      <div class="segmented" id="tabs">
+        <button class="active" data-tab="login">Sign in</button>
+        <button data-tab="register">Create account</button>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <label class="field"><span>Email address</span>
+          <div class="input"><i data-icon="mail"></i><input name="email" type="email" placeholder="you@student.edu.pk" autocomplete="username"></div>
+        </label>
+        <label class="field"><span>Password</span>
+          <div class="input"><i data-icon="lock"></i><input name="password" type="password" placeholder="Enter your password" autocomplete="current-password"><button type="button" class="eye" title="Show password" tabindex="-1"><i data-icon="eye"></i></button></div>
+        </label>
+        <button type="submit" class="btn primary block">Sign in <i data-icon="arrow"></i></button>
+      </form>
+
+      <form id="registerForm" novalidate hidden>
+        <label class="field"><span>Full name</span>
+          <div class="input"><i data-icon="user"></i><input name="name" placeholder="e.g. Ali Raza"></div>
+        </label>
+        <label class="field"><span>Registration no.</span>
+          <div class="input"><i data-icon="idcard"></i><input name="regNo" placeholder="e.g. FA23-BSE-045"></div>
+        </label>
+        <label class="field"><span>Email address</span>
+          <div class="input"><i data-icon="mail"></i><input name="email" type="email" placeholder="you@student.edu.pk"></div>
+        </label>
+        <label class="field"><span>Password</span>
+          <div class="input"><i data-icon="lock"></i><input name="password" type="password" placeholder="At least 6 characters" autocomplete="new-password"><button type="button" class="eye" title="Show password" tabindex="-1"><i data-icon="eye"></i></button></div>
+        </label>
+        <button type="submit" class="btn primary block">Create account <i data-icon="arrow"></i></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
